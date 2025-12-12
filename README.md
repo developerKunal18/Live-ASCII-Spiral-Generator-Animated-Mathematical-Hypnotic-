@@ -1,0 +1,2 @@
+# Live-ASCII-Spiral-Generator-Animated-Mathematical-Hypnotic-
+A dynamic ASCII animation that draws rotating spirals, expanding galaxies, and vortex effects inside the terminal.  This project uses:  Polar → Cartesian math  Real-time animation  Terminal rendering  Rotation, scaling, wave functions  Beautiful ASCII characters (*, ·, o, @, #, etc.)  And the spiral moves, rotates, pulses, and changes intensity .
